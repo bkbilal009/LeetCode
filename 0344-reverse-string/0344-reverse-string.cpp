@@ -1,16 +1,17 @@
 class Solution {
 public:
     void reverseString(vector<char>& s) {
-        int i = 0;
-        int j = s.size() - 1;
+        int left = 0;
+        int right = size(s)-1;
 
-        while (i < j){
-            char temp = s[i];
-            s[i] = s[j];
-            s[j] = temp;
+        while(left < right){
+            int temp = s[left];
+            s[left] = s[right];
+            s[right] = temp;
 
-            i++;
-            j--;
+            left++;
+            right--;
         }
+
     }
 };
